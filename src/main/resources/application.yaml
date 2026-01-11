@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: lovable-clone
+    description: this is application
+
+  datasource:
+    url: jdbc:postgresql://localhost:9000/testDB
+    username: testUser
+    password: password
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format-sql: true
+
+jwt:
+  secret-key: asfuhsfqhfiahfahrfi308f8ofho3f034w409fjwoafhofha
+
+stripe:
+  api:
+    secret: sk_test_51So52OK8rDP9IETSUeJutEebc37uq9b2MPD6UAFAEYmidKJsr77kREetTZmFP5wmjKE5llsoKr5R5uM2DVrtqYCe00i3EICYRB
+  webhook:
+    secret: whsec_8e843218c81d3a71d5ca4ba2de6f61b05a392eb20128c7dae07958ad4851e2b8
+
+client.url: http://localhost:8080
