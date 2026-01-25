@@ -48,7 +48,6 @@ public class BillingController {
     public ResponseEntity<CheckoutResponse> createCheckoutResponse (
             @RequestBody CheckoutRequest request
     ) {
-        System.out.println("Reached controller");
         return ResponseEntity.ok(paymentProcessor.createCheckoutSessionUrl(request));
     }
 
