@@ -43,6 +43,7 @@ public class ProjectServiceImpl implements ProjectService{
 
     @Override
     public ProjectResponse createProject(ProjectRequest request) {
+        System.out.println("========== CREATE PROJECT SERVICE ==========");
         if(!subscriptionService.canCreateNewProject()){
             throw new BadRequestException("User can not create new project with current plan, Upgrade plan now");
         }

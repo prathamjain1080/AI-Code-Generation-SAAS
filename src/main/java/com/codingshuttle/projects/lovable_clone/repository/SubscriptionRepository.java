@@ -8,7 +8,7 @@ import java.util.Optional;
 import java.util.Set;
 
 public interface SubscriptionRepository extends JpaRepository<Subscription, Long> {
-    Optional<Subscription> findByUserAndStatusIn(Long userId, Set<SubscriptionStatus> statusSet );
+    Optional<Subscription> findByUser_IdAndStatusIn(Long userId, Set<SubscriptionStatus> statusSet );
 
     boolean existsByStripeSubscriptionId(String subscriptionId);
 

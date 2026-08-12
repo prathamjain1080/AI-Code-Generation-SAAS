@@ -39,7 +39,7 @@ public class SubscriptionServiceImpl implements SubscriptionService {
     public SubscriptionResponse getCurrentSubscription() {
         Long userId = authUtil.getCurrentUserId();
 
-        var currentSubscription = subscriptionRepository.findByUserAndStatusIn(userId, Set.of(
+        var currentSubscription = subscriptionRepository.findByUser_IdAndStatusIn(userId, Set.of(
            SubscriptionStatus.ACTIVE, SubscriptionStatus.PAST_DUE,
                 SubscriptionStatus.TRIALING
         )).orElse(

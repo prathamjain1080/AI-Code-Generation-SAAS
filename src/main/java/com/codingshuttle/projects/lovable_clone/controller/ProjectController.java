@@ -30,6 +30,8 @@ public class ProjectController {
 
     @PostMapping
     public ResponseEntity<ProjectResponse> createProject(@RequestBody @Valid ProjectRequest request){
+        System.out.println("========== CREATE PROJECT CONTROLLER ==========");
+        System.out.println("🔥🔥🔥 CREATE PROJECT HIT 🔥🔥🔥");
         return ResponseEntity.status(HttpStatus.CREATED).body(projectService.createProject(request));
     }
 
