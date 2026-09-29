@@ -10,7 +10,7 @@ import java.util.List;
 public interface ProjectService {
     List<ProjectSummaryRespose> getUserProjects();
 
-     ProjectResponse getUserProjectById(Long id);
+    ProjectSummaryRespose getUserProjectById(Long id);
 
      ProjectResponse updateProject(Long id, ProjectRequest request);
 

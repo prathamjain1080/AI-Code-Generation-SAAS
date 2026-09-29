@@ -10,9 +10,8 @@ import java.util.List;
 
 public record ChatResponseCustom(
         Long id,
-        ChatSession chatSession,
         MessageRole role, // User, Assistant
-        List<ChatEvent> events,
+        List<ChatEventResponse> events,
         String content,
         Integer tokensUsed,
         Instant createdAt
