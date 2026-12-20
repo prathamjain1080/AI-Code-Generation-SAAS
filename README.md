@@ -1,8 +1,18 @@
-# AppForge - AI Code Generation Saas
+# AppForge
 
-AppForge is a Spring Boot backend for an AI-assisted React application builder. It creates projects from a MinIO starter template, streams code-generation responses from an OpenAI-compatible provider, stores generated project files, manages project collaboration, starts Kubernetes previews, and tracks Stripe subscriptions and AI usage.
+A Spring AI backend streams React code edits, stores project files in MinIO and launches Kubernetes previews.
 
+**Before setup** replace hardcoded secrets with environment references and rotate any exposed credentials. See [Environment Variables](#environment-variables).
 
+<!-- Stream an edit and show the resulting file diff. Save as docs/demo.gif and uncomment the next line. -->
+<!-- ![Stream an edit and show the resulting file diff.](docs/demo.gif) -->
+
+## Get the code
+
+```sh
+git clone https://github.com/prathamjain1080/AI-Code-Generation-SAAS.git
+cd AI-Code-Generation-SAAS
+```
 
 ## Features
 
@@ -194,5 +204,6 @@ Current manifests under `src/main/java/.../k8s/` are local preview infrastructur
 
 The current application uses SLF4J and enables verbose Hibernate/Spring AI logging. Disable SQL and prompt content in production.
 
+## Proposed roadmap
 
-
+- [ ] Test interrupted streams and recovery from partial edits.
